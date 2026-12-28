@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1c35">
+  <title>Last Light · Gull Rock</title>
+  <link rel="icon" href="./assets/beacon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <button id="fullscreen" type="button" aria-label="Toggle fullscreen" title="Toggle fullscreen">
+    <span class="expand" aria-hidden="true"></span>
+    <span class="enter-label">Fullscreen</span><span class="leave-label">Exit fullscreen</span>
+  </button>
+  <p id="notice" role="status"></p>
+
+  <main>
+    <section id="welcome" aria-labelledby="title">
+      <div class="intro">
+        <p class="eyebrow"><span class="star" aria-hidden="true"></span> Gull Rock</p>
+        <h1 id="title">
+          <img src="./assets/last.svg" alt="Last">
+          <img src="./assets/light.svg" alt="Light">
+        </h1>
+        <p class="premise">The lighthouse has gone dark. Find the lens and oil, then light the beacon before you lose all three hearts.</p>
+        <button class="primary" type="button" id="start" autofocus>Start crossing <span aria-hidden="true"></span></button>
+      </div>
+      <div class="quick-keys" aria-label="Keyboard controls">
+        <span><kbd>WASD</kbd> Move</span><span><kbd>E</kbd> Take</span>
+        <span><kbd>U</kbd> Use</span><span><kbd>Space</kbd> Wait</span>
+      </div>
+    </section>
+
+    <section id="play" aria-label="Gull Rock crossing" hidden>
+      <header class="game-heading">
+        <img src="./assets/beacon.svg" width="28" height="42" alt="">
+        <div>
+          <h2>Last Light</h2>
+          <p>Bring the lens and oil to the beacon.</p>
+        </div>
+      </header>
+      <div class="map-wrap">
+        <div id="board" role="group" aria-label="Gull Rock, nine columns by seven rows" tabindex="-1"></div>
+        <section id="finish" role="dialog" aria-labelledby="result" hidden>
+          <div class="outcome">
+            <span class="end-icon" aria-hidden="true"></span>
+            <h2 id="result"></h2>
+            <p id="summary"></p>
+            <button id="again" class="primary" type="button">Play again <span aria-hidden="true"></span></button>
+          </div>
+        </section>
+      </div>
+      <p id="advice" role="status" aria-live="polite"></p>
+      <aside class="journal" aria-label="Keeper's log">
+        <div class="status-row">
+          <div id="health" role="img" aria-label="3 of 3 hearts"><i></i><i></i><i></i></div>
+          <span>Turn <strong id="turn">00</strong></span>
+        </div>
+        <div class="tides">
+          <span class="wave" aria-hidden="true"></span>
+          <div><h3 id="tide">Low tide</h3><p id="forecast"></p></div>
+        </div>
+        <div class="bag">
+          <h3 class="section-label">Inventory</h3>
+          <ul>
+            <li id="pack-lens"><img src="./assets/lens.svg" alt="">Lens</li>
+            <li id="pack-oil"><img src="./assets/oil.svg" alt="">Oil</li>
+            <li id="pack-tonic"><img src="./assets/tonic.svg" alt="">Tonic</li>
+          </ul>
+        </div>
+        <div class="dangers">
+          <p><img src="./assets/crab.svg" alt="">Crab <b>−1 heart</b></p>
+          <p><img src="./assets/surf.svg" alt="">High tide on shoals <b>−2</b></p>
+        </div>
+        <div class="controls">
+          <div class="pad" aria-label="Move with WASD or arrow keys">
+            <button type="button" data-action="north" aria-label="Move north">↑</button>
+            <button type="button" data-action="west" aria-label="Move west">←</button>
+            <button type="button" data-action="south" aria-label="Move south">↓</button>
+            <button type="button" data-action="east" aria-label="Move east">→</button>
+          </div>
+          <div class="actions">
+            <button type="button" data-action="take"><kbd>E</kbd> Take</button>
+            <button type="button" data-action="use"><kbd>U</kbd> Use</button>
+            <button type="button" data-action="wait"><kbd>Space</kbd> Wait</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
