@@ -1,5 +1,7 @@
 # Last Light
 
+[Play Last Light on GitHub Pages](https://fengyvhao-official.github.io/bth012-a2-last-light/)
+
 An AI-generated BTH012 study project built on the supplied `bth012-a2.zip` starter. The keeper on Gull Rock has three hearts. Pick up a lens and oil in either order and use them at the lighthouse in the northeast.
 
 ## Run and test
@@ -47,8 +49,8 @@ A longer route in `test/Game.test.js` starts by collecting the tonic, then colle
 - `index.html` defines the screens. `styles.css` provides all layout and motion. The opening illustration in `assets/gull-rock.png` was made with the built-in image generation tool. The remaining original SVG sprites, terrain and lettering use pixel shapes.
 - `test/` contains a Vitest suite for each class plus browser tests. `test/browser.js` supplies small DOM doubles. It does not replace browser checks for rendering and interaction.
 
-## Publishing a version you have authored
+## GitHub Pages
 
-The [GitHub Pages workflow](.github/workflows/static.yml) targets `main` and publishes only `index.html`, `styles.css`, `assets` and `src`. In a repository where publishing is permitted, select GitHub Actions as the Pages source. After a successful run, visit the actual Pages URL and test a crossing. The commit URL and playable URL identify different things. A local preview does not establish a deployment.
+The [Pages workflow](.github/workflows/static.yml) deploys the static game from `main`. Only `index.html`, `styles.css`, `assets` and `src` go into the site. The [deployment history](https://github.com/fengyvhao-official/bth012-a2-last-light/actions/workflows/static.yml) identifies the revision used for each deployment.
 
 Workflow adapted from [GitHub's static site starter](https://github.com/actions/starter-workflows/blob/main/pages/static.yml) and [Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
