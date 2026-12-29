@@ -4,8 +4,6 @@
 
 The keeper on Gull Rock has three hearts. Pick up a lens and oil in either order and use them at the lighthouse in the northeast.
 
-I checked and supplied the BTH012 starter, `bth012-a2.zip`. Codex designed, implemented and tested the game.
-
 ## Run and test
 
 Use Node 24 from this directory. The course template lists Vitest, ESLint and their supporting tools. This project adds no dependencies. Vite is provided by the template's Vitest installation.
