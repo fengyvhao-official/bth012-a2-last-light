@@ -2,7 +2,9 @@
 
 [Play Last Light on GitHub Pages](https://fengyvhao-official.github.io/bth012-a2-last-light/)
 
-An AI-generated BTH012 study project built on the supplied `bth012-a2.zip` starter. The keeper on Gull Rock has three hearts. Pick up a lens and oil in either order and use them at the lighthouse in the northeast.
+The keeper on Gull Rock has three hearts. Pick up a lens and oil in either order and use them at the lighthouse in the northeast.
+
+I checked and supplied the BTH012 starter, `bth012-a2.zip`. Codex designed, implemented and tested the game.
 
 ## Run and test
 
